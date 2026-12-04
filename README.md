@@ -35,26 +35,16 @@ Final project report
 Understand sales and profit trends.
 Identify top-performing products and customers.
 Analyse category and regional performance.
-Generate insights to support business decisions.
+Generate useful insights to support business decisions.
 
-### 5. Project Structure
+### 5. Dataset
+The project uses the SuperStore sales dataset.
 
-5. Project Structure
-E-Commerce-Sales-Analytics/
-│
-├── Dataset/
-│   ├── SuperStoreOrders.csv
-│   └── cleaned_data.csv
-│
-├── python/
-│   └── data analyse.ipynb
-│
-├── README.md
-└── requirements.txt
-
-
+Raw dataset: SuperStoreOrders.csv
+Cleaned dataset: cleaned_data.csv
 
 ### 6. Current Status
 Python analysis completed. SQL and Power BI work are planned.
-
 This project is being developed as part of my Data Analytics learning journey.
+### 7. Project Repository
+This repository contains the dataset, Python analysis notebook and project documentation.
