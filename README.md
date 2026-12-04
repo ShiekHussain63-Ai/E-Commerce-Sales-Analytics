@@ -39,8 +39,20 @@ Generate insights to support business decisions.
 
 ### 5. Project Structure
 
-python/ – Python analysis notebook
-README.md – Project documentation
+5. Project Structure
+E-Commerce-Sales-Analytics/
+│
+├── Dataset/
+│   ├── SuperStoreOrders.csv
+│   └── cleaned_data.csv
+│
+├── python/
+│   └── data analyse.ipynb
+│
+├── README.md
+└── requirements.txt
+
+
 
 ### 6. Current Status
 Python analysis completed. SQL and Power BI work are planned.
