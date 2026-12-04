@@ -1,30 +1,48 @@
 E-Commerce Sales Analytics Project
-Project Overview
-An E-Commerce Sales Analytics project focused on exploring sales data, identifying business trends, and generating useful insights.
-Tools and Technologies
+E-Commerce Sales Analysis using Python, SQL and Power BI
+1. Project Overview
+This project focuses on analysing e-commerce sales data to identify business trends, understand customer behaviour, evaluate product performance and generate meaningful business insights.
+2. Tools and Technologies
 
 Python
 Pandas
 Matplotlib
 Jupyter Notebook
+SQL (Planned)
+Power BI (Planned)
 
-Project Progress
-Completed
+3. Project Progress
+Completed – Python Analysis
 
 Data loading and exploration
 Data cleaning and preprocessing
 Exploratory Data Analysis (EDA)
 Sales and profit analysis
-Product and customer analysis
+Product performance analysis
+Customer analysis
 Shipping analysis
 Profit margin analysis
 Data visualizations
 
-Planned
+Upcoming Work
 
 SQL analysis
-Power BI dashboard
+Power BI dashboard development
 Final project report
 
-Project Status
-Python analysis completed. SQL and Power BI are in progress/planned.
+4. Project Objectives
+
+Understand sales and profit trends.
+Identify top-performing products and customers.
+Analyse category and regional performance.
+Generate insights to support business decisions.
+
+5. Project Structure
+
+python/ – Python analysis notebook
+README.md – Project documentation
+
+6. Current Status
+Python analysis completed. SQL and Power BI work are planned.
+
+This project is being developed as part of my Data Analytics learning journey.
